@@ -1,0 +1,9 @@
+marks = {
+    "Asha": 82,
+    "Ravi": 67,
+    "Meena": 91,
+    "Karan": 74
+}
+
+for name in marks:
+    print(name, "scored", marks[name])
