@@ -1,0 +1,16 @@
+marks = {
+    "Asha": 82,
+    "Ravi": 67,
+    "Meena": 91,
+    "Karan": 74
+}
+
+total = 0
+
+for name in marks:
+    total = total + marks[name]
+
+average = total / len(marks)
+
+print("Total =", total)
+print("Average =", average)
