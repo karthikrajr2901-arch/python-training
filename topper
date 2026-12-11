@@ -1,0 +1,16 @@
+marks = {
+    "Asha": 82,
+    "Ravi": 67,
+    "Meena": 91,
+    "Karan": 74
+}
+
+topper = ""
+highest = 0
+
+for name in marks:
+    if marks[name] > highest:
+        highest = marks[name]
+        topper = name
+
+print("Topper:", topper, highest)
